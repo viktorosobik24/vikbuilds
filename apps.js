@@ -1,17 +1,17 @@
 // Each platform can have its own release history. Keep the newest build first.
-function desktopReleases(base, macVersion, sizes, { macOS = 14, x64Version = macVersion } = {}) {
+function desktopReleases(base, macVersion, sizes, { macOS = 14, x64Version = macVersion, downloadBase } = {}) {
   return {
     mac: [{
       version: macVersion, requires: 'macOS ' + macOS + ' or later · Apple silicon',
-      file: base + '-Mac-arm64.zip', size: sizes.mac
+      downloadBase, file: base + '-Mac-arm64.zip', size: sizes.mac
     }],
     windows: [{
       version: x64Version, requires: 'Windows · x64 · WebView2 Runtime',
-      file: base + '-Windows-x64.zip', size: sizes.windows
+      downloadBase, file: base + '-Windows-x64.zip', size: sizes.windows
     }],
     linux: [{
       version: x64Version, requires: 'Linux · x64 · glibc 2.34+ · GTK 3 · WebKitGTK 4.1',
-      file: base + '-Linux-x64.zip', size: sizes.linux
+      downloadBase, file: base + '-Linux-x64.zip', size: sizes.linux
     }]
   }
 }
@@ -53,7 +53,7 @@ const apps = [
       { image: 'mac-batch.webp', title: 'Batch queue', platform: 'Mac', caption: 'Choose an output format for each file and a destination for the converted copies.' },
       { image: 'mac-settings.webp', title: 'Export settings', platform: 'Mac', caption: 'Adjust file quality and settings.' }
     ],
-    releases: desktopReleases('Universal-Converter-0.2.5', '0.2.5', { mac: '29.9 MB', windows: '43.8 MB', linux: '39.4 MB' }, { macOS: 11 })
+    releases: desktopReleases('Universal-Converter-0.2.6', '0.2.6', { mac: '29.9 MB', windows: '43.8 MB', linux: '39.4 MB' }, { macOS: 11, downloadBase: 'https://github.com/viktorosobik24/vikbuilds/releases/download/universal-converter-0.2.6/' })
   },
   {
     name: 'Transcript Vault',
