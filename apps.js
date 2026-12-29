@@ -29,7 +29,7 @@ const apps = [
       { image: 'draft-RichText.webp', title: 'Rich Text / TXT', platform: 'Mac', caption: 'Format a document with fonts and lists or write plain text in a TXT file.' },
       { image: 'draft-PDFEdit.webp', title: 'PDF editor', platform: 'Mac', caption: 'Select an object on the page to adjust its position, size or text.' }
     ],
-    releases: desktopReleases('Draftboard', '0.12.5', { mac: '13 MB', windows: '12.7 MB', linux: '8.8 MB' }, { x64Version: '0.1.0' })
+    releases: desktopReleases('Draftboard', '0.12.6', { mac: '13.1 MB', windows: '11.3 MB', linux: '7.8 MB' }, { x64Version: '0.1.1', downloadBase: 'https://github.com/viktorosobik24/vikbuilds/releases/download/draftboard-0.12.6/' })
   },
   {
     name: 'Pathlight',
