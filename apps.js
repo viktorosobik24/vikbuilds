@@ -35,13 +35,13 @@ const apps = [
     name: 'Pathlight',
     icon: 'Pathlight.png',
     tint: '#b9ddd4',
-    summary: 'Find files by name or path and create workspaces.',
-    description: 'Search a folder even if you only remember part of a filename. Keep different locations open in tabs and pin the folders you visit most.',
+    summary: 'Search for files, preview images and group folders in a workspace.',
+    description: 'Type a keyword or paste a path into Search. Switch between Icons, List and Columns in Browse and Workspace. Each remembers your last view.',
     screens: [
-      { image: 'browse.png', title: 'Browse', platform: 'Mac', caption: 'Jump straight to a path or open a folder in a new tab.' },
-      { image: 'projects.png', title: 'Workspace', platform: 'Mac', caption: 'Group files and folders in a project without moving the originals.' }
+      { image: 'pathlight-columns.png', title: 'Columns', platform: 'Mac', caption: 'Select a folder to see what’s inside or an image to preview it alongside its file details.' },
+      { image: 'pathlight-workspace.png', title: 'Workspace', platform: 'Mac', caption: 'Use Icons to scan a project folder while keeping your other locations close at hand.' }
     ],
-    releases: desktopReleases('Pathlight', '1.3.6', { mac: '2.5 MB', windows: '6.2 MB', linux: '4.3 MB' }, { x64Version: '0.1.0' })
+    releases: desktopReleases('Pathlight-1.4.0', '1.4.0', { mac: '3.0 MB', windows: '7.6 MB', linux: '4.9 MB' }, { downloadBase: 'https://github.com/viktorosobik24/vikbuilds/releases/download/pathlight-1.4.0/' })
   },
   {
     name: 'Universal Converter',
