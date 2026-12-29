@@ -38,10 +38,10 @@ const apps = [
     summary: 'Search for files, preview images and group folders in a workspace.',
     description: 'Type a keyword or paste a path into Search. Switch between Icons, List and Columns in Browse and Workspace. Each remembers your last view.',
     screens: [
-      { image: 'pathlight-columns.png', title: 'Columns', platform: 'Mac', caption: 'Select a folder to see what’s inside or an image to preview it alongside its file details.' },
+      { image: 'pathlight-columns-141.png', title: 'Columns', platform: 'Mac', caption: 'Scroll sideways through your folders and return to the selected image without losing your place.' },
       { image: 'pathlight-workspace.png', title: 'Workspace', platform: 'Mac', caption: 'Use Icons to scan a project folder while keeping your other locations close at hand.' }
     ],
-    releases: desktopReleases('Pathlight-1.4.0', '1.4.0', { mac: '3.0 MB', windows: '7.6 MB', linux: '4.9 MB' }, { downloadBase: 'https://github.com/viktorosobik24/vikbuilds/releases/download/pathlight-1.4.0/' })
+    releases: desktopReleases('Pathlight-1.4.1', '1.4.1', { mac: '3.0 MB', windows: '7.6 MB', linux: '4.9 MB' }, { downloadBase: 'https://github.com/viktorosobik24/vikbuilds/releases/download/pathlight-1.4.1/' })
   },
   {
     name: 'Universal Converter',
